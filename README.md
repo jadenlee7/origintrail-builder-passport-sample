@@ -2,6 +2,8 @@
 
 [한국어](#한국어) · [English](#english)
 
+![Builder Passport 구조 — 수료증 UAL이 Builder Passport, Project, Milestone, SHA-256 Evidence로 연결되는 Knowledge Asset 그래프](https://easyfarm-operator.netlify.app/origintrail/builder-passport-diagram.png)
+
 ## 이 폴더가 하는 일
 
 이 폴더는 외부 파트너에게 공개 가능한 **온체인 빌더 샘플**입니다.  
