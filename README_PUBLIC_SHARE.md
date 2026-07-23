@@ -12,7 +12,7 @@
 - 개인정보: private-by-default, 공개 발행은 consent 플래그가 있어야만 허용
 - 실서비스 토큰/키/DB 정보는 전혀 포함되지 않음
 
-링크: `work/easyfarm/examples/origintrail-builder-passport-public`
+링크: https://github.com/jadenlee7/origintrail-builder-passport-sample
 
 원하시면 이 구조를 기반으로 귀사 문서/프로세스에 맞춘 맞춤형 브릿지 템플릿도 바로 만들어드립니다.
 
