@@ -1,0 +1,13 @@
+PREFIX schema: <https://schema.org/>
+
+# Change the text filter to the capability your company needs.
+SELECT ?builder ?label ?skill ?credential
+WHERE {
+  ?builder a schema:Person ;
+           schema:name ?label ;
+           schema:knowsAbout ?skill ;
+           schema:hasCredential ?credential .
+  FILTER(CONTAINS(LCASE(STR(?skill)), "verifiable ai"))
+}
+ORDER BY ?label
+LIMIT 50

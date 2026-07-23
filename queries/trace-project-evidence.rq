@@ -1,0 +1,19 @@
+PREFIX schema: <https://schema.org/>
+
+# Trace a project back to its builder, learning credential, and evidence digest.
+SELECT ?project ?projectName ?builder ?credential ?milestone ?evidenceUrl ?sha256
+WHERE {
+  ?project a schema:SoftwareSourceCode ;
+           schema:name ?projectName ;
+           schema:creator ?builder ;
+           schema:isBasedOn ?credential .
+
+  ?milestone a schema:CreativeWork ;
+             schema:isPartOf ?project ;
+             schema:associatedMedia ?evidence .
+
+  ?evidence schema:contentUrl ?evidenceUrl ;
+            schema:sha256 ?sha256 .
+}
+ORDER BY DESC(?milestone)
+LIMIT 100

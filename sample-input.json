@@ -1,0 +1,41 @@
+{
+  "privacy": "private",
+  "public_consent": false,
+  "actor": {
+    "id": "urn:origintrail-korea:builder:sample-001",
+    "type": "Person",
+    "public_label": "DKG Builder 001",
+    "description": "Pseudonymous Korean builder creating provenance-aware AI products.",
+    "skills": [
+      "OriginTrail DKG",
+      "Knowledge Assets",
+      "Verifiable AI",
+      "JSON-LD"
+    ],
+    "profile_url": "https://example.org/builders/sample-001"
+  },
+  "certificate": {
+    "ual": "did:dkg:base:8453/0x0000000000000000000000000000000000000000/12345",
+    "name": "OriginTrail DKG On-chain Learning Credential"
+  },
+  "project": {
+    "id": "urn:origintrail-korea:project:provenance-checker:v1",
+    "name": "Korean Content Provenance Checker",
+    "description": "Reference application that connects AI answers to verifiable source Knowledge Assets.",
+    "version": "1.0.0",
+    "application_category": "DeveloperApplication",
+    "code_repository": "https://github.com/example/origintrail-provenance-checker",
+    "license": "https://opensource.org/license/mit",
+    "programming_languages": ["Python", "JavaScript"],
+    "keywords": ["OriginTrail", "DKG", "provenance", "verifiable AI", "Korea"]
+  },
+  "milestone": {
+    "id": "urn:origintrail-korea:milestone:provenance-checker:demo-v1",
+    "name": "First verifiable answer demo",
+    "description": "The application returned an answer with its source certificate and project Knowledge Assets.",
+    "date_published": "2026-07-22",
+    "status": "Completed",
+    "evidence_url": "https://example.org/evidence/provenance-checker-demo-v1.json",
+    "evidence_sha256": "a4c2f3d1458e2b12bb79f43ad7456f6b990ace2d980f7c1a68ff9f1c03b0c8a1"
+  }
+}
