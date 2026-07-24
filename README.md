@@ -51,7 +51,15 @@ OriginTrail DKG Node의 Essentials 플러그인은 JSON-LD Knowledge Asset 생�
 - 첫 KA 발행: [Basic Knowledge Asset operations](https://docs.origintrail.io/getting-started/basic-knowledge-asset-operations)
 - 커스텀 MCP/REST 플러그인: [Customizing your DKG agent](https://docs.origintrail.io/build-a-dkg-node-ai-agent/customizing-your-dkg-agent)
 
-### 1분 실행
+### 웹에서 바로 생성 (설치 없음)
+
+Python이 없어도 됩니다. 웹 생성기에서 폼만 채우면 같은 검증 규칙으로 3개의 JSON-LD를
+브라우저 안에서 만들어줍니다 (업로드·서버 저장 없음, 번들 SHA-256이 이 저장소의 Python
+구현과 동일하게 계산됩니다).
+
+👉 **[Builder Passport 웹 생성기](https://easyfarm-operator.netlify.app/origintrail/passport-builder.html)**
+
+### 1분 실행 (Python)
 
 Python 외의 패키지는 필요하지 않습니다.
 
