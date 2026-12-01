@@ -1,3 +1,19 @@
+<p align="center">
+  <img src="docs/brand/coineasy-logo-oct.svg" alt="CoinEasy" width="280">
+</p>
+
+# OriginTrail Korea Builder Passport · 오리진트레일 코리아 빌더 패스포트
+
+**한국어** · **English**
+
+오리진트레일 온체인 학습 수료증을 빌더 포트폴리오와 연결하는 공개 레퍼런스입니다.
+
+Public reference implementation for linking OriginTrail on-chain learning credentials to builder portfolios.
+
+[웹사이트](https://www.coineasy.xyz/) · [인사이트](https://insights.coineasy.xyz/) · [배우기](https://learn.coineasy.xyz/) · [X](https://x.com/Coiniseasy) · [텔레그램](https://t.me/coiniseasy) · [YouTube](https://www.youtube.com/@CoinEasy)
+
+---
+
 # OriginTrail Korea Builder Passport
 
 [한국어](#한국어) · [English](#english)
